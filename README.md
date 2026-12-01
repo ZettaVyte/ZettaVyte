@@ -22,7 +22,6 @@ Cientista de Dados formado pela **FIAP** *(disciplinas concluídas, aguardando c
 Meu foco é tirar modelos do ambiente exploratório e transformá-los em soluções escaláveis que resolvem problemas reais — com interesse especial em **projetos voltados à área da saúde e impacto social (como CitizenTech)**.
 
 **Atualmente:** cursando a formação **AI Software Engineer** (Data Science Academy) e desenvolvendo arquiteturas preditivas e cognitivas ponta a ponta.
-
 <br>
 
 ### Stack & Ferramentas
@@ -35,7 +34,6 @@ Meu foco é tirar modelos do ambiente exploratório e transformá-los em soluç�
   <tr><td><b>Big Data & DevOps</b></td><td>Apache Spark (PySpark) &nbsp;/&nbsp; Hadoop &nbsp;/&nbsp; Docker &nbsp;/&nbsp; Git &nbsp;/&nbsp; GitHub</td></tr>
   <tr><td><b>BI & Negócios</b></td><td>Power BI &nbsp;/&nbsp; Tableau &nbsp;/&nbsp; Plotly &nbsp;/&nbsp; Scrum &nbsp;/&nbsp; Kanban</td></tr>
 </table>
-
 <br>
 
 ### Projetos em destaque
@@ -70,10 +68,3 @@ Meu foco é tirar modelos do ambiente exploratório e transformá-los em soluç�
 <sub>Também no portfólio: <a href="https://github.com/ZettaVyte/global_solution"><b>RecomendaIAgro · Data Lakehouse & Recomendação no Agronegócio</b></a> (AWS S3, Glue, Athena & Apriori)</sub>
 
 <br>
-
-### Estatísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZettaVyte&show_icons=true&bg_color=2E313A&title_color=9489CC&text_color=F0F0F4&icon_color=AD2748&border_color=5051BF" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZettaVyte&layout=compact&bg_color=2E313A&title_color=9489CC&text_color=F0F0F4&border_color=5051BF" height="165" alt="Top Languages" />
-</p>
