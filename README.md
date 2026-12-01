@@ -46,16 +46,16 @@ Meu foco é tirar modelos do ambiente exploratório e transformá-los em soluç�
       <code>Python</code> <code>Random Forest</code> <code>Scikit-learn</code> <code>Streamlit</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZettaVyte/healthcare-noshow-prediction#healthcare-noshow-prediction"><b>Healthcare No-Show Prediction · Saúde Pública</b></a> · <a href="https://www.kaggle.com/code/vitorifantunes/healthcare-noshow-prediction-vfa">Kaggle</a><br>
-      <sub>Pipeline supervisionado com 110 mil+ registros da rede pública de saúde, comparando modelos baseados em árvore com TargetEncoder e StratifiedKFold e atingindo 81% de recall nas faltas.</sub><br><br>
-      <code>Python</code> <code>LightGBM</code> <code>Scikit-learn</code> <code>TargetEncoder</code>
+      <a href="https://github.com/ZettaVyte/A_EYEHORUS_SENTINEL_EC_2026_FIAP_LOCAWEB#%EF%B8%8F-a-eyehorus-sentinel"><b>A-EYEHORUS Sentinel · ITSM Preditivo & GenAI</b></a><br>
+      <sub>Pipeline completo conectando Oracle Cloud, Python e Machine Learning (Prophet e XGBoost) para prever picos de incidentes e risco de quebra de OLA, integrado ao Llama 3 para alertas prescritivos no Power BI.</sub><br><br>
+      <code>Oracle Cloud</code> <code>Python</code> <code>XGBoost</code> <code>Llama 3</code> <code>Power BI</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZettaVyte/A_EYEHORUS_SENTINEL_EC_2026_FIAP_LOCAWEB#%EF%B8%8F-a-eyehorus-sentinel"><b>A-EYEHORUS Sentinel · ITSM Preditivo & GenAI</b></a><br>
-      <sub>Pipeline completo conectando Oracle Cloud, Python e Machine Learning (Prophet e XGBoost) para prever picos de incidentes e risco de quebra de OLA, integrado ao Llama 3 para alertas prescritivos no Power BI.</sub><br><br>
-      <code>Oracle Cloud</code> <code>Python</code> <code>XGBoost</code> <code>Llama 3</code> <code>Power BI</code>
+      <a href="https://github.com/ZettaVyte/healthcare-noshow-prediction#healthcare-noshow-prediction"><b>Healthcare No-Show Prediction · Saúde Pública</b></a> · <a href="https://www.kaggle.com/code/vitorifantunes/healthcare-noshow-prediction-vfa">Kaggle</a><br>
+      <sub>Pipeline supervisionado com 110 mil+ registros da rede pública de saúde, comparando modelos baseados em árvore com TargetEncoder e StratifiedKFold e atingindo 81% de recall nas faltas.</sub><br><br>
+      <code>Python</code> <code>LightGBM</code> <code>Scikit-learn</code> <code>TargetEncoder</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ZettaVyte/enterprise-challenge-2025-main#nextripai---an%C3%A1lise-preditiva-de-clientes"><b>NexTripAI · Segmentação & Predição (ClickBus)</b></a><br>
