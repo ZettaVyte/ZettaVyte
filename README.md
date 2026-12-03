@@ -29,7 +29,7 @@ Meu foco é tirar modelos do ambiente exploratório e transformá-los em soluç�
 <table>
   <tr><td><b>Linguagens</b></td><td>Python &nbsp;/&nbsp; SQL &nbsp;/&nbsp; R</td></tr>
   <tr><td><b>Data Science & ML</b></td><td>Pandas &nbsp;/&nbsp; NumPy &nbsp;/&nbsp; Scikit-learn &nbsp;/&nbsp; LightGBM &nbsp;/&nbsp; XGBoost &nbsp;/&nbsp; TensorFlow &nbsp;/&nbsp; PyTorch</td></tr>
-  <tr><td><b>GenAI & Aplicações</b></td><td>LLMs (Llama 3) &nbsp;/&nbsp; Prompt Engineering &nbsp;/&nbsp; APIs REST &nbsp;/&nbsp; Streamlit</td></tr>
+  <tr><td><b>GenAI & Aplicações</b></td><td>LLMs (gpt-oss-120b) &nbsp;/&nbsp; Prompt Engineering &nbsp;/&nbsp; APIs REST &nbsp;/&nbsp; Streamlit</td></tr>
   <tr><td><b>Cloud & Bancos de Dados</b></td><td>Oracle Cloud &nbsp;/&nbsp; AWS (S3, Glue, Athena) &nbsp;/&nbsp; Databricks</td></tr>
   <tr><td><b>Big Data & DevOps</b></td><td>Apache Spark (PySpark) &nbsp;/&nbsp; Hadoop &nbsp;/&nbsp; Docker &nbsp;/&nbsp; Git &nbsp;/&nbsp; GitHub</td></tr>
   <tr><td><b>BI & Negócios</b></td><td>Power BI &nbsp;/&nbsp; Tableau &nbsp;/&nbsp; Plotly &nbsp;/&nbsp; Scrum &nbsp;/&nbsp; Kanban</td></tr>
@@ -47,7 +47,7 @@ Meu foco é tirar modelos do ambiente exploratório e transformá-los em soluç�
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ZettaVyte/A_EYEHORUS_SENTINEL_EC_2026_FIAP_LOCAWEB#%EF%B8%8F-a-eyehorus-sentinel"><b>A-EYEHORUS Sentinel · ITSM Preditivo & GenAI</b></a><br>
-      <sub>Pipeline completo conectando Oracle Cloud, Python e Machine Learning (Prophet e XGBoost) para prever picos de incidentes e risco de quebra de OLA, integrado ao Llama 3 para alertas prescritivos no Power BI.</sub><br><br>
+      <sub>Pipeline completo conectando Oracle Cloud, Python e Machine Learning (Prophet e XGBoost) para prever picos de incidentes e risco de quebra de OLA, integrado ao gpt-oss-120b para alertas prescritivos no Power BI.</sub><br><br>
       <code>Oracle Cloud</code> <code>Python</code> <code>XGBoost</code> <code>Llama 3</code> <code>Power BI</code>
     </td>
   </tr>
